@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-17T21:40:32.586Z",
+  "updated_at": "2026-12-18T09:24:05.587Z",
   "summary": {
     "daily_txns": 119283,
-    "daily_vol": 11588,
-    "avg_tx": 0.1,
+    "daily_vol": 11061,
+    "avg_tx": 0.09,
     "txns_d": null,
     "vol_d": null,
     "avg_tx_d": null,
@@ -896,7 +896,7 @@
     {
       "d": "11/17",
       "tx": 238478,
-      "vol": 26887
+      "vol": 0
     },
     {
       "d": "11/18",
@@ -1274,29 +1274,29 @@
   ],
   "chains": {
     "base": {
-      "real_volume_30d": 24846,
-      "real_txns_30d": 764642,
-      "pct_of_volume": 59.16
+      "real_volume_30d": 18833,
+      "real_txns_30d": 549892,
+      "pct_of_volume": 73.03
     },
     "solana": {
-      "real_volume_30d": 12303,
-      "real_txns_30d": 80642,
-      "pct_of_volume": 29.3
+      "real_volume_30d": 6949,
+      "real_txns_30d": 52913,
+      "pct_of_volume": 26.95
     },
     "sei": {
       "real_volume_30d": 0,
-      "real_txns_30d": 6,
+      "real_txns_30d": 3,
       "pct_of_volume": 0
     },
     "ripple": {
-      "real_volume_30d": 220,
-      "real_txns_30d": 34619,
-      "pct_of_volume": 0.52
+      "real_volume_30d": 2,
+      "real_txns_30d": 24,
+      "pct_of_volume": 0.01
     },
     "polygon": {
-      "real_volume_30d": 4626,
-      "real_txns_30d": 235,
-      "pct_of_volume": 11.02
+      "real_volume_30d": 4,
+      "real_txns_30d": 92,
+      "pct_of_volume": 0.02
     },
     "bsc": {
       "real_volume_30d": 0,
@@ -1305,7 +1305,7 @@
     },
     "avalanche": {
       "real_volume_30d": 0,
-      "real_txns_30d": 11,
+      "real_txns_30d": 5,
       "pct_of_volume": 0
     }
   }
